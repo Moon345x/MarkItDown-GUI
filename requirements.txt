@@ -1,0 +1,2 @@
+echo "customtkinter" > requirements.txt
+echo "markitdown" >> requirements.txt
